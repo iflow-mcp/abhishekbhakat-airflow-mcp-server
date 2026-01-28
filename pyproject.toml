@@ -1,5 +1,5 @@
 [project]
-name = "airflow-mcp-server"
+name = "iflow-mcp_abhishekbhakat_airflow-mcp-server"
 version = "0.9.2rc1"
 description = "MCP Server for Airflow"
 readme = "README.md"
@@ -30,7 +30,7 @@ GitHub = "https://github.com/abhishekbhakat/airflow-mcp-server"
 Issues = "https://github.com/abhishekbhakat/airflow-mcp-server/issues"
 
 [project.scripts]
-airflow-mcp-server = "airflow_mcp_server.__main__:main"
+iflow-mcp-abhishekbhakat-airflow-mcp-server = "airflow_mcp_server.__main__:main"
 
 [project.optional-dependencies]
 dev = [
